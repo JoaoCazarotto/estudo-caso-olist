@@ -36,21 +36,15 @@ Os arquivos CSV foram lidos e utilizados para criação de views utilizando o ba
 
 * **Análise de Sazonalidade**
 
-<p align="center">
-  <img src="img/sazonalidade.png" alt="Análise de Sazonalidade" width="100%">
-</p>
+![Análise de Sazonalidade](img/Sazonalidade.png)
 
 * **Análise de Performance de Categorias**
 
-<p align="center">
-  <img src="img/Categorias.png" alt="Análise de Categorias" width="100%">
-</p>
+![Análise de Categorias](img/Categorias.png)
 
 * **Análise de Performance por Produto**
 
-<p align="center">
-  <img src="img/Produtos.png" alt="Análise de Produtos" width="100%">
-</p>
+![Análise de Produtos](img/Produtos.png)
 
 
 Os painéis destacam nossas conclusões, com pico de vendas na Black Friday, queda no mês seguinte, concentração de vendas maior durante a semana e com produtos bastante distribuídos na receita de vendas mas com categorias apresentando um destaque maior de participação.
